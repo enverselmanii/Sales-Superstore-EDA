@@ -192,7 +192,7 @@ def region_analysis(df):
 # MAIN PROGRAM
 # ==========================================
 if __name__ == "__main__":
-    path = r"C:\Users\enver\OneDrive\Desktop\PythonUshtrime\sales project\samplesuperstore.csv"
+    path = r"samplesuperstore.csv"
 
     df = clean_data(load_data(path))
     save_clean_data(df)
